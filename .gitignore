@@ -31,3 +31,9 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# Python ML files
+venv/
+__pycache__/
+*.joblib
+.env
