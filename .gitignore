@@ -1,0 +1,9 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+student_performance_model.joblib
+label_encoder.joblib
+.DS_Store
